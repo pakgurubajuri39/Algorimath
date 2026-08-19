@@ -1,0 +1,8 @@
+{
+  "name": "Algorimath Generator Engine",
+  "description": "Sistem cerdas pembuat materi, contoh soal bertahap, dan lembar kerja matematika berjenjang ala Kumon (Level 6A - Level O & X) siap cetak dan ekspor HTML.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
